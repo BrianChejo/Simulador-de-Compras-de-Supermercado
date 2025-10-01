@@ -1,0 +1,25 @@
+Coca-Cola 255                  10
+Leche Cindor                   50
+Naranjas de jugo               20
+Helados bombom                 30
+Leche Serenisima Vit.A+D       10
+Yogur entero durazno           05
+Queso reggianito               02
+Cerveza AmsTel Lager           15
+Cerveza Schneider              20
+Vino Toro Malbec               10
+Sprite 1.5L                    08
+Remera algodon                 05
+Pantalon jean                  03
+Manzanas Fuji                  10
+Bananas Ecuador                15
+Pan lactal blanco              04
+Galletitas Express             06
+Alfajor Terrabusi              03
+Agua mineral Villavicencio     12
+Queso crema La Serenisima      07
+Fernet Branca                  05
+Camisa manga larga             02
+Peras Williams                 08
+Pan integral                   06
+Gatorade naranja               04

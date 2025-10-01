@@ -1,0 +1,40 @@
+12406297 10 Naranjas de jugo               0054 1526.28 gramos     2 20  3 10  5 10  1 25  7 15  6 25  2 10
+03456781 14 Leche Cindor                   2101 0630.86 cc         1  5  4 15  4 15  3 20  4 10  6 25  2 15
+19967859 08 Coca-Cola 225                  0081 3845.12 litros     2 20  4 10  2 15  3 10  1  5  4 25  6 25
+58791254 14 Helados bombom                 0000 0802.65 gramos     1 20  1 20  1 15  4 15  3 25  2 25  5 20
+74141296 14 Leche Serenisima Vit.A+D       0000 0785.09 litros     6 20  3 20  2 15  4 15  3 25  2 25  5 20
+05978451 14 Yogur entero durazno           0028 2041.02 litros     2 20  3 20  0 15  2 15  2  5  3 25  6 20
+03236875 14 Queso reggianito               0011 01873.3 kilo       4 20  3 20  1 15  3 15  3 25  3 25  3 20
+80196873 05 Cerveza AmsTel Lager           0160 3421.87 litros     2 20  2 20  6 15  2 15  4 25  3 25  2 20
+13102456 05 Cerveza Schneider              0130 0936.05 gramos     1 20  3 20  5 15  1 15  1 25  1 55  5 20
+78678241 05 Vino Toro Malbec               0190 0809.09 litros     2 20  2 20  4 15  4 15  2 25  0 25  6 20
+12345678 08 Sprite 1.5L                    0052 0002500 litros     0  0  0  0  0  0  0  0  0  0  0  0  0  0
+87654321 03 Remera algodon                 0040 3500.50 unidades   2 15  3 10  5 20  1 25  0  0  0  0  0  0
+45678912 03 Pantalon jean                  0012 4500.75 unidades   2 20  4 15  0  0  0  0  0  0  0  0  0  0
+98765432 10 Manzanas Fuji                  0000 1200.45 kilo       3 10  5 15  2 20  0  0  0  0  0  0  0  0
+23456789 10 Bananas Ecuador                0000  900.30 kilo       2 20  3 10  5 10  0  0  0  0  0  0  0  0
+34567890 12 Pan lactal blanco              0056 0650.25 unidades   1 15  4 10  0  0  0  0  0  0  0  0  0  0
+56789012 12 Galletitas Express             0024 0745.32 pack       2 20  3 15  5 10  0  0  0  0  0  0  0  0
+67890123 12 Alfajor Terrabusi              0022 4908.45 pack       5 20  3 15  2 10  0  0  0  0  0  0  0  0
+78901234 08 Agua mineral Villavicencio     0028 00600.5 litros     2 10  4 15  0  0  0  0  0  0  0  0  0  0
+89012345 14 Queso crema La Serenisima      0008 0800.75 gramos     3 20  2 15  0  0  0  0  0  0  0  0  0  0
+90123456 05 Fernet Branca                  0170 0005000 litros     2 25  4 20  0  0  0  0  0  0  0  0  0  0
+01234567 03 Camisa manga larga             0023 6000.25 unidades   1 15  0  0  0  0  0  0  0  0  0  0  0  0
+12345679 10 Peras Williams                 0000 01100.6 kilo       2 20  0  0  0  0  0  0  0  0  0  0  0  0
+23456780 12 Pan integral                   0034 00700.4 unidades   4 15  0  0  0  0  0  0  0  0  0  0  0  0
+34567891 08 Gatorade naranja               0078 01500.3 litros     2 15  0  0  0  0  0  0  0  0  0  0  0  0
+45678901 14 Manteca La Serenisima          0060  900.25 gramos     3 20  0  0  0  0  0  0  0  0  0  0  0  0
+56789013 05 Vino Rutini Malbec             0150 4500.75 litros     2 20  0  0  0  0  0  0  0  0  0  0  0  0
+67890124 03 Zapatillas deportivas          0020 8000.50 unidades   5 25  0  0  0  0  0  0  0  0  0  0  0  0
+78901235 10 Uvas negras                    0030 2000.60 kilo       2 15  0  0  0  0  0  0  0  0  0  0  0  0
+89012346 12 Facturas medialunas            0040  600.80 unidades   4 10  0  0  0  0  0  0  0  0  0  0  0  0
+90123457 08 Jugo Cepita naranja            0080 1200.45 litros     2 10  0  0  0  0  0  0  0  0  0  0  0  0
+01234568 14 Dulce de leche La Serenisima   0050  850.30 gramos     3 15  0  0  0  0  0  0  0  0  0  0  0  0
+12345680 05 Cerveza Brahma                 0200 1000.25 litros     2 20  0  0  0  0  0  0  0  0  0  0  0  0
+23456782 03 Medias algodon                 0060  400.50 unidades   1 10  0  0  0  0  0  0  0  0  0  0  0  0
+34567892 10 Naranjas navel                 0000 1400.60 kilo       2 20  0  0  0  0  0  0  0  0  0  0  0  0
+45678902 12 Galletitas Pepitos             0040  700.75 pack       2 15  0  0  0  0  0  0  0  0  0  0  0  0
+56789014 08 Fanta naranja                  0070 1800.30 litros     2 10  0  0  0  0  0  0  0  0  0  0  0  0
+67890125 14 Queso pategras                 0030 2000.50 gramos     3 20  0  0  0  0  0  0  0  0  0  0  0  0
+78901236 05 Vino Norton Malbec             0150 3000.25 litros     2 20  0  0  0  0  0  0  0  0  0  0  0  0
+89012347 03 Bufanda lana                   0020 2500.75 unidades   1 15  0  0  0  0  0  0  0  0  0  0  0  0

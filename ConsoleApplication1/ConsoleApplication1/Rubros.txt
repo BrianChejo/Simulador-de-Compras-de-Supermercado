@@ -1,0 +1,15 @@
+01 CARNES             
+02 PESCADOS           
+03 ROPA               
+04 CALZADO            
+05 BEBIDAS CON ALCOHOL
+06 FIAMBRES           
+07 LACTEOS            
+08 BEBIDAS SIN ALCOHOL
+09 VERDURAS           
+10 FRUTAS             
+11 PANIFICADOS        
+12 PANADERIA          
+13 CONGELADOS         
+14 LACTEOS            
+15 LIMPIEZA           

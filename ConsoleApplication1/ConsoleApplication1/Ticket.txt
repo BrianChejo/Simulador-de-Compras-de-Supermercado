@@ -1,0 +1,180 @@
+K O T T O
+Yo te reconozco
+SUC 170
+XXXXXXXXXXXXXXX 9999
+XXXXXX
+C.U.I.T. 99-99999999-9
+Fecha: miercoles 01/10/2025
+Hora: 12:13:18
+Nro. Ticket: 9999-99999999
+Nro. Caja: 9999
+----------------------------------------
+F A C T U R A - B
+ORIGINAL
+----------------------------------------
+50 x $  630.86
+Leche Cindor                  cc        
+ 3456781                                 $ 31543.00
+Comu.     15                                 $ -4731.45
+
+ 0 x $  802.65
+Helados bombom                gramos    
+58791254                                 $ 0.00
+
+ 0 x $  785.09
+Leche Serenisima Vit.A+D      litros    
+74141296                                 $ 0.00
+
+ 5 x $ 2041.02
+Yogur entero durazno          litros    
+ 5978451                                 $ 10205.10
+
+ 2 x $ 1873.30
+Queso reggianito              kilo      
+ 3236875                                 $ 3746.60
+Comu.     20                                 $ -749.32
+
+15 x $ 3421.87
+Cerveza AmsTel Lager          litros    
+80196873                                 $ 51328.05
+Comu.     25                                 $ -12832.01
+
+20 x $  936.05
+Cerveza Schneider             gramos    
+13102456                                 $ 18721.00
+
+10 x $  809.09
+Vino Toro Malbec              litros    
+78678241                                 $ 8090.90
+Comu.     15                                 $ -1213.64
+
+ 8 x $ 2500.00
+Sprite 1.5L                   litros    
+12345678                                 $ 20000.00
+
+ 3 x $ 4500.75
+Pantalon jean                 unidades  
+45678912                                 $ 13502.25
+Comu.     15                                 $ -2025.34
+
+ 0 x $ 1200.45
+Manzanas Fuji                 kilo      
+98765432                                 $ 0.00
+
+ 4 x $  650.25
+Pan lactal blanco             unidades  
+34567890                                 $ 2601.00
+Comu.     10                                 $ -260.10
+
+ 6 x $  745.32
+Galletitas Express            pack      
+56789012                                 $ 4471.92
+
+ 3 x $ 4908.45
+Alfajor Terrabusi             pack      
+67890123                                 $ 14725.35
+
+12 x $  600.50
+Agua mineral Villavicencio    litros    
+78901234                                 $ 7206.00
+Comu.     15                                 $ -1080.90
+
+ 7 x $  800.75
+Queso crema La Serenisima     gramos    
+89012345                                 $ 5605.25
+
+ 5 x $ 5000.00
+Fernet Branca                 litros    
+90123456                                 $ 25000.00
+Comu.     20                                 $ -5000.00
+
+ 2 x $ 6000.25
+Camisa manga larga            unidades  
+ 1234567                                 $ 12000.50
+
+ 0 x $ 1100.60
+Peras Williams                kilo      
+12345679                                 $ 0.00
+
+ 6 x $  700.40
+Pan integral                  unidades  
+23456780                                 $ 4202.40
+Comu.     15                                 $ -630.36
+
+SubTot. sin descuentos....:               $ 232949.33
+Descuentos por promociones:          $ -28523.12
+========================================
+T O T A L                                        $ 204426.22
+========================================
+Su pago con Tipo Pago:                    $ 204426.22
+Su vuelto:                                          $ 9.99
+G R A C I A S  P O R  S U  C O M P R A
+Para consultas, sugerencias o reclamos
+comunicarse al correo infoKotto.com.ar
+---------------------------------------------------------------------------------------------------
+                       Listado de Articulos ordenados por Codigo de Rubro
+===================================================================================================
+Cod. Rubro:  3 ROPA               
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+87654321 Remera algodon                  40  3500.50 unidades   2 15 3 10 5 20 1 25 0  0 0  0 0  0
+45678912 Pantalon jean                   12  4500.75 unidades   2 20 4 15 0  0 0  0 0  0 0  0 0  0
+ 1234567 Camisa manga larga              23  6000.25 unidades   1 15 0  0 0  0 0  0 0  0 0  0 0  0
+67890124 Zapatillas deportivas           20  8000.50 unidades   5 25 0  0 0  0 0  0 0  0 0  0 0  0
+23456782 Medias algodon                  60   400.50 unidades   1 10 0  0 0  0 0  0 0  0 0  0 0  0
+
+Cod. Rubro:  5 BEBIDAS CON ALCOHOL
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+80196873 Cerveza AmsTel Lager           160  3421.87 litros     2 20 2 20 6 15 2 15 4 25 3 25 2 20
+13102456 Cerveza Schneider              130   936.05 gramos     1 20 3 20 5 15 1 15 1 25 1 55 5 20
+78678241 Vino Toro Malbec               190   809.09 litros     2 20 2 20 4 15 4 15 2 25 0 25 6 20
+90123456 Fernet Branca                  170  5000.00 litros     2 25 4 20 0  0 0  0 0  0 0  0 0  0
+56789013 Vino Rutini Malbec             150  4500.75 litros     2 20 0  0 0  0 0  0 0  0 0  0 0  0
+12345680 Cerveza Brahma                 200  1000.25 litros     2 20 0  0 0  0 0  0 0  0 0  0 0  0
+78901236 Vino Norton Malbec             150  3000.25 litros     2 20 0  0 0  0 0  0 0  0 0  0 0  0
+
+Cod. Rubro:  8 BEBIDAS SIN ALCOHOL
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+19967859 Coca-Cola 225                   81  3845.12 litros     2 20 4 10 2 15 3 10 1  5 4 25 6 25
+12345678 Sprite 1.5L                     52  2500.00 litros     0  0 0  0 0  0 0  0 0  0 0  0 0  0
+78901234 Agua mineral Villavicencio      28   600.50 litros     2 10 4 15 0  0 0  0 0  0 0  0 0  0
+34567891 Gatorade naranja                78  1500.30 litros     2 15 0  0 0  0 0  0 0  0 0  0 0  0
+90123457 Jugo Cepita naranja             80  1200.45 litros     2 10 0  0 0  0 0  0 0  0 0  0 0  0
+56789014 Fanta naranja                   70  1800.30 litros     2 10 0  0 0  0 0  0 0  0 0  0 0  0
+
+Cod. Rubro: 10 FRUTAS             
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+12406297 Naranjas de jugo                54  1526.28 gramos     2 20 3 10 5 10 1 25 7 15 6 25 2 10
+98765432 Manzanas Fuji                    0  1200.45 kilo       3 10 5 15 2 20 0  0 0  0 0  0 0  0
+23456789 Bananas Ecuador                  0   900.30 kilo       2 20 3 10 5 10 0  0 0  0 0  0 0  0
+12345679 Peras Williams                   0  1100.60 kilo       2 20 0  0 0  0 0  0 0  0 0  0 0  0
+78901235 Uvas negras                     30  2000.60 kilo       2 15 0  0 0  0 0  0 0  0 0  0 0  0
+34567892 Naranjas navel                   0  1400.60 kilo       2 20 0  0 0  0 0  0 0  0 0  0 0  0
+
+Cod. Rubro: 12 PANADERIA          
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+34567890 Pan lactal blanco               56   650.25 unidades   1 15 4 10 0  0 0  0 0  0 0  0 0  0
+56789012 Galletitas Express              24   745.32 pack       2 20 3 15 5 10 0  0 0  0 0  0 0  0
+67890123 Alfajor Terrabusi               22  4908.45 pack       5 20 3 15 2 10 0  0 0  0 0  0 0  0
+23456780 Pan integral                    34   700.40 unidades   4 15 0  0 0  0 0  0 0  0 0  0 0  0
+89012346 Facturas medialunas             40   600.80 unidades   4 10 0  0 0  0 0  0 0  0 0  0 0  0
+45678902 Galletitas Pepitos              40   700.75 pack       2 15 0  0 0  0 0  0 0  0 0  0 0  0
+
+Cod. Rubro: 14 LACTEOS            
+Cod.Art. Descripcion                    Stk.   Pre.Uni. U.Med.  TD % TD % TD % TD % TD % TD % TD %
+---------------------------------------------------------------------------------------------------
+ 3456781 Leche Cindor                  2101   630.86 cc         1  5 4 15 4 15 3 20 4 10 6 25 2 15
+58791254 Helados bombom                   0   802.65 gramos     1 20 1 20 1 15 4 15 3 25 2 25 5 20
+74141296 Leche Serenisima Vit.A+D         0   785.09 litros     6 20 3 20 2 15 4 15 3 25 2 25 5 20
+ 5978451 Yogur entero durazno            28  2041.02 litros     2 20 3 20 0 15 2 15 2  5 3 25 6 20
+ 3236875 Queso reggianito                11  1873.30 kilo       4 20 3 20 1 15 3 15 3 25 3 25 3 20
+89012345 Queso crema La Serenisima        8   800.75 gramos     3 20 2 15 0  0 0  0 0  0 0  0 0  0
+45678901 Manteca La Serenisima           60   900.25 gramos     3 20 0  0 0  0 0  0 0  0 0  0 0  0
+ 1234568 Dulce de leche La Serenisima    50   850.30 gramos     3 15 0  0 0  0 0  0 0  0 0  0 0  0
+67890125 Queso pategras                  30  2000.50 gramos     3 20 0  0 0  0 0  0 0  0 0  0 0  0
+
+===================================================================================================

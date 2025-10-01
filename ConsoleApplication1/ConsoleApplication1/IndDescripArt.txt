@@ -1,0 +1,40 @@
+Naranjas de jugo               00000000 0
+Leche Cindor                   00000001 1
+Coca-Cola 225                  00000002 1
+Helados bombom                 00000003 1
+Leche Serenisima Vit.A+D       00000004 1
+Yogur entero durazno           00000005 1
+Queso reggianito               00000006 1
+Cerveza AmsTel Lager           00000007 1
+Cerveza Schneider              00000008 1
+Vino Toro Malbec               00000009 1
+Sprite 1.5L                    00000010 1
+Remera algodon                 00000011 0
+Pantalon jean                  00000012 1
+Manzanas Fuji                  00000013 1
+Bananas Ecuador                00000014 0
+Pan lactal blanco              00000015 1
+Galletitas Express             00000016 1
+Alfajor Terrabusi              00000017 1
+Agua mineral Villavicencio     00000018 1
+Queso crema La Serenisima      00000019 1
+Fernet Branca                  00000020 1
+Camisa manga larga             00000021 1
+Peras Williams                 00000022 1
+Pan integral                   00000023 1
+Gatorade naranja               00000024 1
+Manteca La Serenisima          00000025 1
+Vino Rutini Malbec             00000026 1
+Zapatillas deportivas          00000027 1
+Uvas negras                    00000028 1
+Facturas medialunas            00000029 1
+Jugo Cepita naranja            00000030 1
+Dulce de leche La Serenisima   00000031 1
+Cerveza Brahma                 00000032 1
+Medias algodon                 00000033 1
+Naranjas navel                 00000034 0
+Galletitas Pepitos             00000035 1
+Fanta naranja                  00000036 1
+Queso pategras                 00000037 1
+Vino Norton Malbec             00000038 1
+Bufanda lana                   00000039 1
